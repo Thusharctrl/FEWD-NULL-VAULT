@@ -161,12 +161,6 @@ NULL VAULT is designed to grow with:
 
 ---
 
-# **📄 License**
-
-MIT License — Open for educational and development use.
-
----
-
 # **💬 Contact / Team**
 
 For updates or collaboration:
